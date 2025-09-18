@@ -202,7 +202,7 @@ This is a demonstration project showing CrewAI capabilities. Feel free to:
 
 ## 📝 License
 
-[Add your license information here]
+This project is licensed under the MIT License
 
 ## 🙏 Acknowledgments
 
