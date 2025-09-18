@@ -1,0 +1,11 @@
+# This requirements.txt is maintained for compatibility
+# For UV users, dependencies are managed via pyproject.toml
+# Install with: pip install -r requirements.txt
+# OR better: use UV with: uv sync
+
+crewai>=0.22.5
+ollama>=0.1.7
+PyPDF2>=3.0.1
+python-docx>=0.8.11
+beautifulsoup4>=4.12.2
+jinja2>=3.1.2
